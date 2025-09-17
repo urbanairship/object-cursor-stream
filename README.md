@@ -4,6 +4,7 @@ de-duped keypath stream
 
 [![Build Status](http://img.shields.io/travis/urbanairship/object-cursor-stream/master.svg?style=flat)](https://travis-ci.org/urbanairship/object-cursor-stream)
 [![npm install](http://img.shields.io/npm/dm/object-cursor-stream.svg?style=flat)](https://www.npmjs.org/package/object-cursor-stream)
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Furbanairship%2Fobject-cursor-stream.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Furbanairship%2Fobject-cursor-stream?ref=badge_shield)
 
 ## Example
 
@@ -40,3 +41,6 @@ This project is licensed under the Apache License, Version 2.0. See
 [LICENSE][license] for the full license.
 
 [license]: ./LICENSE
+
+
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Furbanairship%2Fobject-cursor-stream.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Furbanairship%2Fobject-cursor-stream?ref=badge_large)
